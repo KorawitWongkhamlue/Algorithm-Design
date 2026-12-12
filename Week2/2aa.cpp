@@ -69,20 +69,22 @@ int main() {
         }
     }
 
-    
+    //อ่าน
     while (Q--) {
         int l, r;
         cin >> l >> r;
 
-        int len = r - l + 1;
-        int k = power2[len];
-        int step = 1 << k;
+        int len = r - l + 1; //ความยาวช่วงที่ถูกถาม
+        int k = power2[len]; //เอาข้อมูล k ของ len
+        int step = 1 << k; //ความยาวก้อนที่ใช้
 
-        int ans_left = min_val[k][l];
-        int ans_right = min_val[k][r - step + 1];
+        int ans_left = min_val[k][l]; //ดึงข้อมูลตำแหน่งช่วงครึ่งแรก
+        int ans_right = min_val[k][r - step + 1]; //ดึงตำแหน่งช่วงครึ่งหลัง
 
-        cout << min(ans_left, ans_right) << "\n";
+        cout << min(ans_left, ans_right) << "\n"; 
+        //cin.tie(NULL) ทำให้ออกมาทีเดียว 
     }
+    
 
     return 0;
 }

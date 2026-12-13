@@ -49,7 +49,7 @@ int main(){
         int ans_left = min_val[k][l];
         int ans_right = min_val[k][r - step + 1];
 
-        cout << min(left,right) << "\n";
+        cout << min(ans_left,ans_right) << "\n";
 
     }
 }

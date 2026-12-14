@@ -17,7 +17,7 @@ int main() {
     vector<long long> min_ans(Q, 3000000000LL); //ค่า min เริ่มต้นใส่สูงๆ ได้ ทุก Q ช่อง
 
 
-    //วนรับ lr จน q คำถาม
+    //วนรับ lr จน q คำถาม O(Q)
     for (int q = 0; q < Q; q++) {
         cin >> l[q] >> r[q];
     }
@@ -25,6 +25,7 @@ int main() {
     
     long long current_a = S; //ตัวแปร a ปัจจุบัน
 
+    //O(NxQ)
     for (int i = 1; i <= N; i++) {
         
         for (int q = 0; q < Q; q++) { //O(Q)
@@ -37,6 +38,7 @@ int main() {
         current_a = (current_a * 48271LL) % 2147483647LL;
     }
 
+    //O(Q)
     //loop อ่านคำตอบทีละคำถาม
     for (int q = 0; q < Q; q++) {
         cout << min_ans[q] << "\n";

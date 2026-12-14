@@ -12,6 +12,7 @@ int main() {
     int N, Q;
     if (!(cin >> N >> Q)) return 0;
 
+    //O(logN)
     //เตรียม k ขั้นใหญ่สุด
     int max_k = 0;
     while ((1 << (max_k + 1)) <= N) {
@@ -24,7 +25,7 @@ int main() {
     //เก็บข้อมูล depth ในแต่ละตำแหน่ง N
     vector<int> depth(N + 1, 0);
 
-    
+    //O(N)
     //loop[ input p]
     for (int i = 2; i <= N; i++) {
         int p;
@@ -33,6 +34,7 @@ int main() {
         depth[i] = depth[p] + 1; //i ลึกกว่่า p เสมอ
     }
 
+    //O(NlogN)(logNxN)
     //วนกรอก table 
     /*เริ่ม row k = 1 */
     for (int k = 1; k <= max_k; k++) {

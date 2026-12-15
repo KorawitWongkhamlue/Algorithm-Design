@@ -59,7 +59,7 @@ int main() {
 
        
         //เลื่อนชั้นเท่ากัน
-        int diff = depth[u] - depth[v]; //ต้องขึ้นกี่ขั้นให้เท่ากัน
+        int diff = depth[u] - depth[v]; //ต้องขึ้นกี่   ขั้นให้เท่ากัน
         for (int k = 0; k <= max_k; k++) {
             if ((diff >> k) & 1) { 
                 //diff >> k = เลื่อนขวา k มาไว้ขวาสุด

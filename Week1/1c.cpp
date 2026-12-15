@@ -39,7 +39,7 @@ int main(){
                     }else{
                         int big = *pos;
                         int small = *prev(pos);
-                        if (big-p >= p-small){
+                        if (big-p >= p-small){ //เทียบระยะห่าง
                             cout << small <<'\n';
                         }else{
                             cout << big << '\n';
